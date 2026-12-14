@@ -1,0 +1,313 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 28px 20px 40px;
+  background:
+    radial-gradient(circle at top, rgba(166, 215, 0, 0.12), transparent 30%),
+    linear-gradient(180deg, var(--color-surface-container-lowest) 0%, var(--color-surface) 100%);
+}
+
+.feature-page {
+  width: min(1220px, 100%);
+  min-height: 180px;
+  padding: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  background: linear-gradient(
+    135deg,
+    rgba(41, 42, 44, 0.92),
+    rgba(27, 28, 30, 0.92)
+  );
+}
+
+.feature-page h1 {
+  margin: 6px 0 0;
+  color: var(--color-primary);
+  font-size: 28px;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+}
+
+.cinema-navbar {
+  width: min(1220px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 18px 16px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  background: rgba(28, 30, 33, 0.82);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.02), 0 18px 42px rgba(0, 0, 0, 0.28);
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 150px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #dffb80 0%, var(--color-surface-tint) 100%);
+  color: var(--color-on-primary-fixed);
+  font-size: 1.05rem;
+  font-weight: 800;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+.brand-name {
+  color: var(--color-primary);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.nav-link {
+  padding: 10px 14px;
+  border-radius: 999px;
+  color: rgba(227, 226, 228, 0.8);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #f8fdf0;
+  background: rgba(166, 215, 0, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(166, 215, 0, 0.2);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  min-width: 0;
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 260px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  background: rgba(17, 18, 20, 0.8);
+  color: rgba(196, 201, 174, 0.82);
+}
+
+.search-field svg {
+  flex-shrink: 0;
+}
+
+.search-field input {
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+}
+
+.search-field input::placeholder {
+  color: rgba(196, 201, 174, 0.7);
+}
+
+.search-field:focus-within {
+  border-color: rgba(166, 215, 0, 0.42);
+  color: #f8fdf0;
+  box-shadow: 0 0 22px rgba(166, 215, 0, 0.08);
+}
+
+.ghost-btn,
+.primary-btn {
+  border: 0;
+  border-radius: 999px;
+  padding: 11px 18px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+  cursor: pointer;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.ghost-btn {
+  background: rgba(255, 255, 255, 0.02);
+  color: #f4f4f5;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  text-decoration: none;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-surface-tint) 100%);
+  color: var(--color-on-primary);
+  box-shadow: 0 0 22px rgba(166, 215, 0, 0.28);
+}
+
+.ghost-btn:hover,
+.primary-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(18, 19, 21, 0.5);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.card-label {
+  margin: 0 0 6px;
+  color: rgba(196, 201, 174, 0.8);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+
+.rating-tag {
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #f0f5d6;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.card-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+  color: rgba(244, 244, 245, 0.8);
+  font-size: 0.8rem;
+}
+
+.card-info span {
+  padding: 7px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card-footer {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.card-footer strong {
+  color: #f4f7f6;
+  font-size: 1.5rem;
+  letter-spacing: -0.04em;
+}
+
+.tiny-cta {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #dffb80 0%, #a6d700 100%);
+  color: #1a1f00;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .cinema-navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    padding-top: 6px;
+    flex-wrap: wrap;
+  }
+
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .search-field {
+    min-width: 100%;
+  }
+
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 18px 12px 28px;
+  }
+
+  .cinema-navbar {
+    padding: 14px 14px 16px;
+    gap: 12px;
+  }
+
+  .brand-wrap {
+    width: 100%;
+    justify-content: center;
+    min-width: unset;
+  }
+
+  .nav-links {
+    gap: 4px;
+  }
+
+  .nav-link {
+    padding: 8px 10px;
+    font-size: 0.82rem;
+  }
+
+  .ghost-btn,
+  .primary-btn {
+    flex: 1;
+    min-width: 120px;
+  }
+
+  .card-footer {
+    align-items: center;
+  }
+}
+
